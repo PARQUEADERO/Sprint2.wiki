@@ -1,0 +1,6 @@
+-para los archivos css añardirlos a la carpeta llamada "css"
+-para los archivos javascript añardirlos a la carpeta llamada "js"
+-para los archivos html añardirlos a la carpeta llamada "html"
+-para los archivos php añardirlos a la carpeta llamada "php"
+-En caso de descargar un archivo de estilos o diseños predeterminados , dejarlo en una carpeta en el mismo nivel que la de "html"
+-Si se desea cambiar la base de datos exportar el archi sql con la base de datos y la tablas
