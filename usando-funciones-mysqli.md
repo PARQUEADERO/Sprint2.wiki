@@ -1,0 +1,3 @@
+-# conexión:  mysqli_connect("localhost","root","","parqueadero");   esta función toma como parametros el servidor , la cuenta  y la base de datos
+-# consulta : mysqli_query($cnx,$q);  con ésta función se hacen todo tipo de consulta  y recibe la conexión y la consulta
+-# Recorrer consulta : fetch_assoc() ;   para recorrer la información que trae la consulta
