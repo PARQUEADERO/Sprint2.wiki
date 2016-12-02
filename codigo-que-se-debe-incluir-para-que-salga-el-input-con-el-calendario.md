@@ -1,6 +1,5 @@
 En el html se debe incluir el siguien codigo javascript para que se genere el lenguaje y las fechas:
-
-
+`
 <script type="text/javascript">
     $('.form_datetime').datetimepicker({
         language:  'es',
@@ -33,4 +32,4 @@ En el html se debe incluir el siguien codigo javascript para que se genere el le
 		maxView: 1,
 		forceParse: 0
     });
-</script>
+</script>`
